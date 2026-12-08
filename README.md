@@ -1,6 +1,8 @@
 # Nusantara Street Cup — 5v5 Soccer
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/billahalmuhtadi33-byte/soccer-game-20261207/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/billahalmuhtadi33-byte/soccer-game-20261207/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
 
 **Nusantara Street Cup** is a complete 5v5 soccer match in the browser: your Garuda
 (teal and white) against the AI's Barracuda (coral and black), on a floodlit pitch with
